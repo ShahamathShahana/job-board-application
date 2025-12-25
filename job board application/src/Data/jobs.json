@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer",
+    "company": "Tech Innovators",
+    "location": "New York",
+    "salary": "$90,000",
+    "description": "Work on modern frontend frameworks and create pixel-perfect UIs."
+  },
+  {
+    "id": 2,
+    "title": "Backend Developer",
+    "company": "CodeBase Inc",
+    "location": "San Francisco",
+    "salary": "$110,000",
+    "description": "Develop robust backend systems and RESTful APIs."
+  },
+   {
+    "id": 3,
+    "title": "React Developer",
+    "company": "Tech Innovators",
+    "location": "New York",
+    "salary": "$90,000",
+    "description": "Work on modern frontend frameworks and create pixel-perfect UIs."
+  },
+  {
+    "id": 4,
+    "title": "Python Developer",
+    "company": "CodeBase Inc",
+    "location": "San Francisco",
+    "salary": "$110,000",
+    "description": "Develop robust backend systems and RESTful APIs."
+  },
+  {
+    "id": 5,
+    "title": "Full Stack Developer",
+    "company": "Web Solutions",
+    "location": "Remote",
+    "salary": "$100,000",
+    "description": "Handle both frontend and backend development tasks."
+  },
+  {
+    "id": 6,
+    "title": "Data Scientist",
+    "company": "Data Insights",
+    "location": "Boston",
+    "salary": "$120,000",
+    "description": "Analyze complex data sets to drive business decisions."
+  },
+  {
+    "id": 7,
+    "title": "DevOps Engineer",
+    "company": "CloudNet",
+    "location": "Seattle",
+    "salary": "$115,000",
+    "description": "Maintain and improve cloud infrastructure and CI/CD pipelines."
+  },
+  {
+    "id": 8,
+    "title": "UI/UX Designer",
+    "company": "Creative Minds",
+    "location": "Austin",
+    "salary": "$85,000",
+    "description": "Design user-friendly interfaces and enhance user experience."
+  },
+  {
+    "id": 9,
+    "title": "Mobile App Developer",
+    "company": "AppWorks",
+    "location": "Chicago",
+    "salary": "$105,000",
+    "description": "Build and maintain mobile applications for iOS and Android."
+  },
+  {
+    "id": 10,
+    "title": "Cybersecurity Analyst",
+    "company": "SecureTech",
+    "location": "Washington D.C.",
+    "salary": "$125,000",
+    "description": "Protect company data and systems from cyber threats."
+  }
+]
